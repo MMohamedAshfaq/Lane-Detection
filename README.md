@@ -175,5 +175,5 @@ Thus, the lane detection pipeline is successfully implemented by completing the 
 
 ##  Developed By
 
-* **Name:**M Mohamed Ashfaq
+* Name:M Mohamed Ashfaq
 * **Register No:** 212224240090
